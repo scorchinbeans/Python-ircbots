@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA256
-
 Licenses: BSD, Apache 2.0 license, and 
 this, the scorchinbeans license(C)(TM)
 
@@ -833,11 +830,4 @@ is=JO2MLHdEsmJZcMLG
 All restrictions are effective
 only after amendment, and not
 retroactively.
------BEGIN PGP SIGNATURE-----
 
-iJEEAREIADkWIQTJ6c4LV15sw6QCKJALnO0yt8sIjgUCaud6nhsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQC5ztMrfLCI59nAD+PcpFSt4mVslnSAW4npcc
-6BOVHUaOnO/Hg5ePnLD617cA/2vMJv79r76Ca7HrnVTLqMN63wZnoLFSSOaj+J7X
-YHYi
-=1gun
------END PGP SIGNATURE-----
