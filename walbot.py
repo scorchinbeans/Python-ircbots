@@ -34,7 +34,7 @@ class walbot(boilerplate):
         if cmd[0] == "!electrum" and self.acct == snick:
             cmd = ' '.join(cmd[1:])
             wal = acct[snick]
-            x = popen('electrum -w {walad}/wal %s' % cmd, 'r')
+            x = popen(f'electrum -w {walad}/{wal} %s' % cmd, 'r')
             e.privmsg(e.source.nick, x.read ())
 
         if cmd[0] == "!adduser":
