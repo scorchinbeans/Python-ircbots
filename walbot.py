@@ -36,7 +36,7 @@ class walbot(boilerplate):
 
         if cmd[0] == "!adduser":
             tc = f'electrum {walad}/{cmd[1]}' \
-             f' create --password "{cmd[2]}"'
+             f' create --password {cmd[2]}'
             x = popen(tc + cmd[1], 'r').read()
             c.privmsg(e.source.nick, x)
 
