@@ -44,7 +44,7 @@ class walbot(boilerplate):
 
         if cmd[0] == "!login":
             tc = f"electrum -w {walad}/{cmd[1]}" \
-             f" load_wallet -W {cmd[1]}"
+             f" load_wallet --password {cmd[2]}"
             status = os .WEXITSTATUS (sys(tc))
             if status != 0: self.acct[nick] = cmd[1]
             else: c.privmsg(e.source.nick, \
