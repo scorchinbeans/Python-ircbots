@@ -51,8 +51,7 @@ class walbot(boilerplate):
              "[ERROR] Failed login.")
 
         if cmd[0] == "!logout" and self.acct == e.source.nick:
-            tc = f'electrum -w {walad}/{cmd[1]}' \
-             'close_wallet -W {cmd[2]}'
+            tc = f'electrum -w {walad}/{cmd[1]} close_wallet'
             status = os.WEXITSTATUS(sys(tc))
             if status != 0: self.acct[nick] = ''
             else: c.privmsg(e.source.nick, \
