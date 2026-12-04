@@ -31,7 +31,7 @@ class walbot(boilerplate):
         cmd = e.arguments[0].split(' ')
         snick = e.source.nick
         
-        if cmd[0] == "!electrum" and self.acct == snick:
+        if cmd[0] == "!electrum" and snick in self.acct.keys():
             cmd, wal = ' '.join(cmd[1:]), acct[snick]
             x = popen(f'electrum -w {walad}/{wal} %s' % cmd, 'r')
             e.privmsg(e.source.nick, x.read ())
