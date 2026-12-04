@@ -29,4 +29,4 @@ class electrum(boilerplate):
 
 def walapi(serv=None)
     opts = {'wal': serv}
-    return electrum()
+    return electrum(opts)
