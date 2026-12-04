@@ -46,13 +46,13 @@ class walbot(boilerplate):
             tc = f"electrum -w {walad}/{cmd[1]}" \
              f" load_wallet --password {cmd[2]}"
             status = os .WEXITSTATUS (sys(tc))
-            if status != 0: self.acct[nick] = cmd[1]
+            if status != 0: self.acct[snick] = cmd[1]
             else: c.privmsg(e.source.nick, \
              "[ERROR] Failed login.")
 
-        if cmd[0] == "!logout" and self.acct == e.source.nick:
-            tc = f'electrum -w {walad}/{cmd[1]} close_wallet'
+        if cmd[0] == "!logout" and snick in self.acct.keys():
+            tc = f'electrum -w {walad}/{acct[snick]} close_wallet'
             status = os.WEXITSTATUS(sys(tc))
-            if status != 0: self.acct[nick] = ''
-            else: c.privmsg(e.source.nick, \
+            if status != 0: self.acct[snick] = ''
+            else: c.privmsg(snick, \
              "[ERROR] Failed logout.")
