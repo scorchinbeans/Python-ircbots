@@ -29,9 +29,12 @@ class walbot(boilerplate):
 
     def on_privmsg(self, c, e):
         cmd = e.arguments[0].split(' ')
-        if cmd[0] == "!electrum" and self.acct == e.source.nick:
+        snick = e.source.nick
+        
+        if cmd[0] == "!electrum" and self.acct == snick:
             cmd = ' '.join(cmd[1:])
-            x = popen('electrum %s' % cmd, 'r')
+            wal = acct[snick]
+            x = popen('electrum -w {walad}/wal %s' % cmd, 'r')
             e.privmsg(e.source.nick, x.read ())
 
         if cmd[0] == "!adduser":
@@ -44,7 +47,7 @@ class walbot(boilerplate):
             tc = f"electrum -w {walad}/{cmd[1]}" \
              f" load_wallet -W {cmd[1]}"
             status = os .WEXITSTATUS (sys(tc))
-            if status != 0: self.acct = e.source.nick
+            if status != 0: self.acct[nick] = cmd[1]
             else: c.privmsg(e.source.nick, \
              "[ERROR] Failed login.")
 
@@ -52,6 +55,6 @@ class walbot(boilerplate):
             tc = f'electrum -w {walad}/{cmd[1]}' \
              'close_wallet -W {cmd[2]}'
             status = os.WEXITSTATUS(sys(tc))
-            if status != 0: self.acct = ''
+            if status != 0: self.acct[nick] = ''
             else: c.privmsg(e.source.nick, \
              "[ERROR] Failed logout.")
