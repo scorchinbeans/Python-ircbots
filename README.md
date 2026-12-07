@@ -1,6 +1,3 @@
-Inversionist(tm) hackerazzi(tm)
-strategem:
-
 Pokerbot.py and blackjackbot.py
 are now per copy retail applications 
 instead of open source. Please email
