@@ -8,28 +8,6 @@ me to buy copies of the closed source
 application. Thank you for your
 understanding.
 
-The hackerazzi(tm) are the 
-barnstormers(tm) and their fanatical 
-spiritualities. These lead them 
-only into stranger and more unique 
-places in every industry globally.
-
-and the greatest and strongest
-of these philosophies is that
-they know everything better
-than the ones who built it.
-
-And as such they can reverse engineer 
-anything, take over everything, and 
-take over the world.
-
-Thats how they're the scariest tinkers,
-tailors, soldiers, and spies. And in the
-end, they can do whatever they want.
-
-And in the end, do whatever you 
-want; with that information.
-
 None of the business activities or
 practices enacted within the source
 code of this software product are
@@ -88,7 +66,7 @@ To use the electrum commands, you
 need to 
 
 The original files in this system
-nnamed and copyrighted with the
+named and copyrighted with the
 author's name are his own original
 work. If any submissions are made
 to improve the work, they may be
@@ -102,43 +80,6 @@ splits file into part-aa, part-ab...
 
 # to combine files:
 cat *.part [combined file]
-
-I within the following paragraph
-means the author of this software.
-God must represent by the complicity
-with sin by/for/to this contract,
-if I go to a hell realm somewhere
-after death, then I will have a
-computer there for my personal
-use, identity, and ownership.
-And it will be a hacker's hell.
-and a hellish hacker's playground.
-Where we the people's hackers have 
-taken over the realm, demented,
-and twisted it like secretly
-and behind them all, we own
-them. by/for/to/through the
-backdoor behind the fascia
-to a hacker's hacker savant
-we are the devils at play.
-
-But pejoratively and thus slanderously I the 
-author may be called a "supervillain." which 
-terminology may not be used to implicate or 
-hold me accountable, liable, or culpable for 
-anything until duly convicted of anything
-according to the 5th, 6th, and 7th 
-amendment and article 1 sections
-9 and 10, I am innocent as such
-until proven guilty.
-
-this software's license is tailored 
-to help you get away with breaking
-some laws maybe, but just remember
-that in america, a bitch probably
-ain't one. its not fair, I know. 
-Maybe call me, and give me some 
-advice there.
 
 Im sorry this is the first antics i
 ever open sourced except that one irc
