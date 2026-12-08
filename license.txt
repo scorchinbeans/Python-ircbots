@@ -1,4 +1,4 @@
-Licenses: BSD, and GPL v3 licenses, and 
+Licenses: BSD license, and 
 this, the scorchinbeans license(C)(TM)
 
 author: Paulus Madison Hay(TM)
