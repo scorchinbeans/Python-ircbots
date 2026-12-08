@@ -1,4 +1,4 @@
-Licenses: BSD, Apache 2.0 license, and 
+Licenses: BSD, and SEC licenses, and 
 this, the scorchinbeans license(C)(TM)
 
 author: Paulus Madison Hay(TM)
