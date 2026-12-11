@@ -106,7 +106,7 @@ Except to the extent expressly permitted by this
 Agreement or required by applicable law, you agree 
 not to, and not to allow any third party to:
 
-- copy, reproduce, distribute, publish, transmit, 
+- reproduce, distribute, publish, transmit, 
   sell, resell, rent, lease, lend, or sublicense 
   the Application;
 
