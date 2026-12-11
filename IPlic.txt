@@ -135,7 +135,8 @@ not to, and not to allow any third party to:
 - use the Application to develop a product or 
   service that competes with it, or to provide 
   a service bureau, time-sharing, hosting, or 
-  similar service to third parties;
+  similar service to third parties if you are
+  a disauthorized party and/or person.
 
 - use the Application to store or transmit
   infringing, defamatory, or otherwise slanderous,
