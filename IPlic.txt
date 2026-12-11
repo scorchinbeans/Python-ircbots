@@ -6,8 +6,8 @@ Last updated: dec 11 2026
 1. Acceptance of This Agreement
 
 This End-User License Agreement (the "Agreement" 
-or "EULA") is a binding contract between {Company 
-Name} ("we", "us", or "our") and you ("you" or 
+or "EULA") is a binding contract between 
+scorchinbeans(tm) co. ("we", "us", or "our") and you ("you" or 
 "your") governing your use of scorchinbots(tm)
 and any related documentation, updates, and 
 components (the "Application"). It applies whether 
