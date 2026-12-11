@@ -137,6 +137,10 @@ not to, and not to allow any third party to:
   a service bureau, time-sharing, hosting, or 
   similar service to third parties;
 
+- use the Application to store or transmit
+  infringing, defamatory, or otherwise slanderous,
+  or blasphemous, material.
+
 You are responsible for all use of the Application 
 under your license, account, or Devices.
 
