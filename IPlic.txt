@@ -9,7 +9,7 @@ Last updated: {Last Updated Date}
 This End-User License Agreement (the "Agreement" 
 or "EULA") is a binding contract between {Company 
 Name} ("we", "us", or "our") and you ("you" or 
-"your") governing your use of {Application Name} 
+"your") governing your use of scorchinbots(tm)
 and any related documentation, updates, and 
 components (the "Application"). It applies whether 
 the Application is downloaded, pre-installed, 
@@ -34,7 +34,7 @@ organization.
 
 For the purposes of this Agreement:
 - "Application" means the software identified as 
-  {Application_Name} in object-code form, together 
+  scorchinbots(tm) in object-code form, together 
   with its Documentation and any Updates or components 
   we provide under this Agreement.
 
@@ -63,7 +63,7 @@ For the purposes of this Agreement:
 
 Subject to your continued compliance with this 
 Agreement and, where the Application is paid, your 
-payment of all applicable fees, {Company_Name} 
+payment of all applicable fees, scorchinbeans(tm) co.
 grants you a limited, non-exclusive, non-transferable, 
 non-sublicensable, and revocable license to install 
 and use the Application for your personal or internal 
@@ -148,14 +148,14 @@ The Application and all copies of it, including
 its code, structure, design, "look and feel," 
 interfaces, content, and Documentation, together 
 with all Intellectual Property Rights in them, 
-are owned by {Company_Name} or its licensors 
+are owned by scorchinbeans(tm) co. or its licensors 
 and are protected by copyright, trademark, and 
 other intellectual property laws. Except for 
 the limited license granted in Section 3, this 
 Agreement does not transfer to you any right, 
 title, or interest in the Application.
 
-Trademarks. "{Company_Name}", "{Application_Name}", 
+Trademarks. "scorchinbeans co.", "scorchinbots", 
 and our related names, logos, and product names are 
 our trademarks. This Agreement does not grant you 
 any right to use them without our prior written 
@@ -178,9 +178,9 @@ respect of the relevant component, the third-
 party or open-source terms govern that component. 
 A list of these components and their notices 
 is available within the Documentation or from 
-{Company_Name} on request. We provide third-
-party components without warranty, to the extent 
-the relevant license allows.
+scorchinbeans(tm) co. on request. We provide 
+third-party components without warranty, to 
+the extent the relevant license allows.
 
 6. Term and Termination
 
@@ -243,28 +243,28 @@ other rights that vary by jurisdiction.
 8. Limitation of Liability
 
 United States. To the fullest extent permitted by 
-law: (a) in no event will {Company_Name} or its 
-licensors be liable for any indirect, incidental, 
+law: (a) in no event will scorchinbeans(tm) co. or 
+its licensors be liable for any indirect, incidental, 
 special, consequential, exemplary, or punitive 
 damages, or for any loss of profits, revenue, 
 data, business, or goodwill, however caused 
 and on any theory of liability, even if advised 
 of the possibility; and (b) the total aggregate 
-liability of {Company_Name} for all claims arising 
-out of or relating to the Application or this 
-Agreement will not exceed the greater of the 
+liability of scorchinbeans(tm) co. for all claims 
+arising out of or relating to the Application or 
+this Agreement will not exceed the greater of the 
 amount you paid for the Application in the twelve 
 (12) months before the event giving rise to the 
-claim or {Liability_Cap}. These limitations apply 
-even if a remedy fails of its essential purpose. 
-Some jurisdictions do not allow the exclusion or 
-limitation of certain damages, so some of the 
-above may not apply to you.
+claim or $12. These limitations apply even if a 
+remedy fails of its essential purpose. Some jurisdictions 
+do not allow the exclusion or limitation of certain 
+damages, so some of the above may not apply to you.
+
 9. Indemnification
 
 To the fullest extent permitted by applicable law, 
 you agree to indemnify, defend, and hold harmless 
-{Company_Name} and its officers, directors, 
+scorchinbeans(tm) co. and its officers, directors, 
 employees, and agents from and against any 
 third-party claims, damages, liabilities, costs, 
 and expenses (including reasonable legal fees) 
@@ -297,16 +297,16 @@ a separate data processing addendum may apply.
 11. Governing Law and Disputes
 
 Informal resolution. Before bringing a formal 
-claim, you agree to contact us at {Email_Address} 
+claim, you agree to contact us at nspadmin@atomicmail.io
 and give us a reasonable opportunity to resolve 
 the matter informally.
 
 Governing law and courts. This Agreement is 
-governed by the laws of {Governing_Law}, without 
-regard to its conflict-of-laws rules. Subject 
-to any arbitration provision below, you and 
-we submit to the exclusive jurisdiction of 
-{Jurisdiction}.
+governed by the laws of louisville kentucky USA, 
+without regard to its conflict-of-laws rules. 
+Subject to any arbitration provision below, 
+you and we submit to the exclusive jurisdiction 
+of louisville kentucky USA.
 
 12. Changes to This Agreement
 
@@ -359,7 +359,7 @@ its reasonable control.
 Notices. We may give you notices by email, through 
 the Application, or by posting them in connection 
 with the Application. You may send us legal notices 
-at {Email_Address} or {Mailing_Address}.
+at nspadmin@atomicmail.io or +1 502-885-3744.
 
 Governing language. If this Agreement is translated 
 into another language and there is a conflict, the 
@@ -383,8 +383,7 @@ do not affect interpretation.
 If you have any questions about this Agreement, 
 contact us at:
 
-{Company Name}
+scorchinbeans(tm) co.
+502-885-3744
 
-{Mailing Address}
-
-Email: {Email Address}
+Email: napadmin@atomicmail.io
