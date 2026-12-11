@@ -1,0 +1,398 @@
+END-USER LICENSE AGREEMENT
+
+Effective Date: {Effective Date}
+
+Last updated: {Last Updated Date}
+
+1. Acceptance of This Agreement
+
+This End-User License Agreement (the "Agreement" 
+or "EULA") is a binding contract between {Company 
+Name} ("we", "us", or "our") and you ("you" or 
+"your") governing your use of {Application Name} 
+and any related documentation, updates, and 
+components (the "Application"). It applies whether 
+the Application is downloaded, pre-installed, 
+accessed online, or delivered through a third
+-party store.
+
+By downloading, installing, copying, accessing, 
+or otherwise using the Application, or by clicking 
+"I Agree," you confirm that you have read and 
+understood this Agreement and that you agree to 
+be bound by it. If you do not agree, do not 
+download, install, or use the Application, 
+and delete any copy in your possession.
+
+If you are accepting this Agreement on behalf of 
+a company or other organization, you represent 
+that you are authorized to bind that organization, 
+in which case "you" and "your" refer to that 
+organization.
+
+2. Definitions
+
+For the purposes of this Agreement:
+- "Application" means the software identified as 
+  {Application_Name} in object-code form, together 
+  with its Documentation and any Updates or components 
+  we provide under this Agreement.
+
+- "Documentation" means the user guides, manuals, 
+  and technical materials we make available for the 
+  Application.
+
+- "Device" means a computer, phone, tablet, server, 
+  or other hardware that you own or control and on 
+  which the Application is installed or run.
+
+- "Update" means a patch, bug fix, enhancement, 
+  upgrade, or new version of the Application that 
+  we make available.
+
+- "Consumer" means an individual acting wholly or 
+  mainly outside their trade, business, craft, or 
+  profession.
+ 
+- "Intellectual Property Rights" means all patent, 
+  copyright, trademark, trade-secret, database, and 
+  other intellectual property rights, whether 
+  registered or not.
+
+3. License Grant
+
+Subject to your continued compliance with this 
+Agreement and, where the Application is paid, your 
+payment of all applicable fees, {Company_Name} 
+grants you a limited, non-exclusive, non-transferable, 
+non-sublicensable, and revocable license to install 
+and use the Application for your personal or internal 
+business purposes. 
+
+Permitted users. If you are an organization, you 
+may allow your employees and contractors to use the 
+Application on your behalf, provided you remain 
+responsible for their compliance with this Agreement.
+
+Evaluation and trial licenses. If the Application 
+is provided for trial, evaluation, beta, or 
+demonstration purposes, the license is granted 
+only for the stated period and only to assess 
+the Application, and we may withdraw it at any 
+time. Such versions may have reduced functionality 
+and may be provided without support.
+
+Reservation of rights. The Application is licensed, 
+not sold. We and our licensors retain all right, 
+title, and interest in and to the Application and 
+all Intellectual Property Rights in it. You receive 
+only the rights expressly granted in this Agreement, 
+and all other rights are reserved.
+
+Updates, upgrades, and support. We may, but are not 
+obligated to, provide Updates. Some Updates may be 
+required for the Application to keep functioning or 
+to remain secure, and, where the Application is 
+configured to do so, Updates may download and 
+install automatically; you consent to this automatic 
+delivery. Updates are governed by this Agreement 
+unless we provide separate terms with them. Any 
+support, maintenance, or service levels are provided 
+only if separately described or agreed in writing, 
+and we may change or discontinue support for older 
+versions.
+
+4. License Restrictions
+
+Except to the extent expressly permitted by this 
+Agreement or required by applicable law, you agree 
+not to, and not to allow any third party to:
+
+- copy, reproduce, distribute, publish, transmit, 
+  sell, resell, rent, lease, lend, or sublicense 
+  the Application;
+
+- modify, adapt, translate, or create derivative 
+  works based on the Application;
+
+- reverse engineer, decompile, or disassemble the 
+  Application, or otherwise attempt to discover 
+  its source code, underlying ideas, or algorithms, 
+  except to the extent this restriction is 
+  prohibited by applicable law (for example, 
+  where the law gives you a non-excludable 
+  right to decompile in order to achieve 
+  interoperability, and only after you have 
+  requested the necessary information from 
+  us);
+
+- remove, alter, or obscure any copyright, 
+  trademark, or other proprietary notice in 
+  or on the Application;
+
+- circumvent, disable, or interfere with any 
+  security, licensing, digital-rights-management, 
+  or access-control feature of the Application;
+
+- use the Application to develop a product or 
+  service that competes with it, or to provide 
+  a service bureau, time-sharing, hosting, or 
+  similar service to third parties;
+
+- use the Application to store or transmit 
+  infringing, defamatory, or otherwise unlawful 
+  material, or any malicious code; or
+
+- use the Application in violation of any 
+  applicable law or regulation, or in breach 
+  of any third party's rights.
+
+You are responsible for all use of the Application 
+under your license, account, or Devices.
+
+5. Intellectual Property
+
+The Application and all copies of it, including 
+its code, structure, design, "look and feel," 
+interfaces, content, and Documentation, together 
+with all Intellectual Property Rights in them, 
+are owned by {Company_Name} or its licensors 
+and are protected by copyright, trademark, and 
+other intellectual property laws. Except for 
+the limited license granted in Section 3, this 
+Agreement does not transfer to you any right, 
+title, or interest in the Application.
+
+Trademarks. "{Company_Name}", "{Application_Name}", 
+and our related names, logos, and product names are 
+our trademarks. This Agreement does not grant you 
+any right to use them without our prior written 
+consent.
+
+Feedback. If you send us feedback, suggestions, 
+or ideas about the Application, you grant us a 
+perpetual, irrevocable, worldwide, royalty-free, 
+sublicensable license to use and exploit them 
+for any purpose, without any obligation or 
+compensation to you.
+
+Third-party and open-source components. The 
+Application may include third-party or open-
+source software that is provided under its 
+own license terms. Those terms are incorporated 
+into this Agreement by reference, and to the 
+extent they conflict with this Agreement in 
+respect of the relevant component, the third-
+party or open-source terms govern that component. 
+A list of these components and their notices 
+is available within the Documentation or from 
+{Company_Name} on request. We provide third-
+party components without warranty, to the extent 
+the relevant license allows.
+
+6. Term and Termination
+
+This Agreement takes effect when you first accept 
+it and continues until terminated.
+
+Termination by you. You may terminate this 
+Agreement at any time by ceasing all use of 
+the Application and deleting all copies in 
+your possession or control.
+
+Termination by us. This Agreement and your license 
+terminate automatically if you breach any of its 
+terms, and we may also suspend or terminate the 
+license if we stop providing the Application or 
+are required to by law. Where reasonable and 
+lawful, we will give you notice and an opportunity 
+to cure a breach before terminating.
+
+Effect of termination. On termination, the license 
+granted to you ends immediately, and you must stop 
+using the Application and delete or remove all 
+copies. Termination does not entitle you to any 
+refund except as required by law or expressly 
+stated.
+
+Survival. The sections that by their nature should 
+survive termination, including Definitions, 
+Intellectual Property, Disclaimer of Warranties, 
+Limitation of Liability, Indemnification, and 
+Governing Law and Disputes, survive termination.
+
+7. Disclaimer of Warranties
+
+The Application is licensed, not sold. To the 
+fullest extent permitted by applicable law, and 
+except as expressly set out in the territory-
+specific terms below and for any statutory rights 
+you have as a Consumer, the Application and any 
+support are provided on an "as is" and "as 
+available" basis.
+
+United States. To the fullest extent permitted by 
+law, we and our licensors disclaim all warranties, 
+conditions, and representations of any kind, whether 
+express, implied, statutory, or arising from course 
+of dealing or usage of trade, including the implied 
+warranties of merchantability, fitness for a 
+particular purpose, title, accuracy, and non-
+infringement. We do not warrant that the Application 
+will meet your requirements, be available on an 
+uninterrupted, timely, secure, or error-free basis, 
+or that any defect will be corrected. No advice or 
+information, whether oral or written, creates any 
+warranty. Some jurisdictions do not allow the 
+exclusion of implied warranties, so some of these 
+exclusions may not apply to you, and you may have 
+other rights that vary by jurisdiction.
+
+8. Limitation of Liability
+
+United States. To the fullest extent permitted by 
+law: (a) in no event will {Company_Name} or its 
+licensors be liable for any indirect, incidental, 
+special, consequential, exemplary, or punitive 
+damages, or for any loss of profits, revenue, 
+data, business, or goodwill, however caused 
+and on any theory of liability, even if advised 
+of the possibility; and (b) the total aggregate 
+liability of {Company_Name} for all claims arising 
+out of or relating to the Application or this 
+Agreement will not exceed the greater of the 
+amount you paid for the Application in the twelve 
+(12) months before the event giving rise to the 
+claim or {Liability_Cap}. These limitations apply 
+even if a remedy fails of its essential purpose. 
+Some jurisdictions do not allow the exclusion or 
+limitation of certain damages, so some of the 
+above may not apply to you.
+9. Indemnification
+
+To the fullest extent permitted by applicable law, 
+you agree to indemnify, defend, and hold harmless 
+{Company_Name} and its officers, directors, 
+employees, and agents from and against any 
+third-party claims, damages, liabilities, costs, 
+and expenses (including reasonable legal fees) 
+arising out of or related to (a) your use of the 
+Application in breach of this Agreement, (b) your 
+violation of any applicable law or of any third 
+party's rights, or (c) content or data you process, 
+store, or distribute using the Application. We will 
+notify you of the claim, give you control of its 
+defense and settlement (with counsel reasonably 
+acceptable to us, and provided no settlement 
+imposes any obligation on us without our consent), 
+and reasonably cooperate at your expense. 
+
+10. Privacy and Data
+
+Our collection and use of personal information 
+in connection with the Application is described 
+in our Privacy Policy, which forms part of this 
+Agreement.
+
+Our handling of personal information is also 
+subject to the US privacy laws that apply to 
+you, which may include the California Consumer 
+Privacy Act (as amended by the CPRA) and other 
+state privacy laws. Where we process personal 
+information on your behalf as a service provider, 
+a separate data processing addendum may apply.
+
+11. Governing Law and Disputes
+
+Informal resolution. Before bringing a formal 
+claim, you agree to contact us at {Email_Address} 
+and give us a reasonable opportunity to resolve 
+the matter informally.
+
+Governing law and courts. This Agreement is 
+governed by the laws of {Governing_Law}, without 
+regard to its conflict-of-laws rules. Subject 
+to any arbitration provision below, you and 
+we submit to the exclusive jurisdiction of 
+{Jurisdiction}.
+
+12. Changes to This Agreement
+
+We may update this Agreement from time to time 
+to reflect changes to the Application, our business, 
+or the law. When we make material changes, we will 
+give reasonable notice, such as by updating the 
+"Last updated" date, posting the new version with 
+the Application, or presenting an in-product notice, 
+and where appropriate we will ask you to actively 
+accept the updated Agreement. Changes take effect 
+when posted unless we state otherwise. Your 
+continued use of the Application after the 
+changes take effect constitutes acceptance, 
+except where applicable law requires your 
+active consent. If you do not agree to the 
+updated Agreement, you must stop using the 
+Application, and, if you are a Consumer who 
+is materially disadvantaged by a change, you 
+may end this Agreement.
+
+13. General
+
+Entire agreement. This Agreement, together with 
+any terms expressly incorporated by reference, 
+is the entire agreement between you and us regarding 
+the Application and supersedes all prior agreements 
+on the same subject.
+
+Severability. If any provision of this Agreement 
+is held to be unenforceable, the remaining provisions 
+remain in full force, and the unenforceable provision 
+will be applied to the maximum extent permitted 
+by law.
+
+No waiver. Our failure to enforce any provision 
+is not a waiver of our right to enforce it later.
+
+Assignment. You may not assign or transfer this 
+Agreement without our prior written consent. We 
+may assign it in connection with a merger, 
+acquisition, reorganization, or sale of assets. 
+This Agreement binds and benefits the parties 
+and their permitted successors and assigns.
+
+Force majeure. Neither party is liable for any 
+delay or failure to perform caused by events beyond 
+its reasonable control.
+
+Notices. We may give you notices by email, through 
+the Application, or by posting them in connection 
+with the Application. You may send us legal notices 
+at {Email_Address} or {Mailing_Address}.
+
+Governing language. If this Agreement is translated 
+into another language and there is a conflict, the 
+English version governs to the extent permitted by 
+law.
+
+Third-party rights. Except as expressly stated 
+(for example, our licensors and any app-store 
+beneficiaries), no person other than the parties 
+has any right to enforce this Agreement.
+
+Relationship. Nothing in this Agreement creates 
+any partnership, agency, joint venture, or employment 
+relationship between the parties.
+
+Headings. Headings are for convenience only and 
+do not affect interpretation.
+
+14. Contact Us
+
+If you have any questions about this Agreement, 
+contact us at:
+
+{Company Name}
+
+{Mailing Address}
+
+Email: {Email Address}
