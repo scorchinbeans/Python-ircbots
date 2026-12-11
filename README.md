@@ -1,10 +1,11 @@
 Nobody except electrum can own
 electrum's bitcoin feature. And
 nobody owns the games of blackjack
-and poker themselves. So all that
-is stated owned here is my exact
-rendition of these theories into
-a software product.
+and poker themselves. All other IP
+is cited by dependencies.  So all 
+that is stated owned here is my exact
+rendition of these theories into a 
+software product.
 
 Pokerbot.py and blackjackbot.py
 are now per copy retail applications 
