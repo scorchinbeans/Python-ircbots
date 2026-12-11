@@ -1,4 +1,4 @@
-Licenses: BSD license, and 
+Licenses: BSD license, IPlic.txt,
 this, the scorchinbeans license(C)(TM)
 
 author: Paulus Madison Hay(TM)
