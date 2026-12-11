@@ -115,14 +115,14 @@ not to, and not to allow any third party to:
 
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
-  its source code, underlying ideas, or algorithms, 
-  except to the extent this restriction is 
-  prohibited by applicable law (for example, 
-  where the law gives you a non-excludable 
-  right to decompile in order to achieve 
+  its source code, underlying ideas, or algorithms
+  as disauthorized by its IP holder(s), except to the 
+  extent this restriction is prohibited by applicable 
+  law (for example, where the law gives you a 
+  non-excludable right to decompile in order to achieve 
   interoperability, and only after you have 
   requested the necessary information from 
-  us);
+  us), or as authorized by its IP holder(s).
 
 - remove, alter, or obscure any copyright, 
   trademark, or other proprietary notice in 
