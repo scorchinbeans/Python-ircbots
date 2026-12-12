@@ -111,7 +111,8 @@ not to, and not to allow any third party to:
   the Application;
 
 - modify, adapt, translate, or create derivative 
-  works based on the Application;
+  works based on the Application without citing
+  the application, its authors, and its holders.
 
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
