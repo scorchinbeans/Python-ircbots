@@ -596,20 +596,20 @@ violation of KRS 434.845, KRS
 The Computer system, any of its owner-authorized users'
 other digital property in question, and/which this data,
 software, and license are stored and operated by, and
-this software's author may not in any context be held,
-found, charged, accused, alleged, implicated, suspected,
-and/or tried of/in any emotional, recidivism, national,
-global, religious, ethnic, psychological, ethical, moral,
-existential, political, ideological, social, philisophical,
-investigative, legal, or consequential identity, posession,
-credibility, warrantability, alledgibility, association,
-complicity, culpability, implicity, responsibility,
-accountability, usage culpability/liability in/to/of
-/and interoperability/connectability/modularity, contempt
-(eg. of court), identity, and/or accountability directly
-and/or indirectly by/to/of/for and/or conflated as/with
-malfeasance, (a) minor(s), obscenity, interest prurience,
-pedophilia, procedural/substantive unconscionability,
+this software's author(s), licensors, and IP owners/holders 
+may not in any context be held, found, charged, accused, 
+alleged, implicated, suspected, and/or tried of/in any 
+emotional, recidivism, national, global, religious, ethnic, 
+psychological, ethical, moral, existential, political, 
+ideological, social, philisophical, investigative, legal, 
+or consequential identity, posession, credibility, warrantability, 
+alledgibility, association, complicity, culpability, implicity, 
+responsibility, accountability, usage culpability/liability 
+in/to/of/and interoperability/connectability/modularity, 
+contempt (eg. of court), identity, and/or accountability 
+directly and/or indirectly by/to/of/for and/or conflated 
+as/with malfeasance, (a) minor(s), obscenity, interest 
+prurience, pedophilia, procedural/substantive unconscionability,
 damages, threats to national security, terrorism,
 insurrection, treason, terrorist activity, an AI/SI,
 targeted, terrorist, criminal, enemy(s) of a/the state,
