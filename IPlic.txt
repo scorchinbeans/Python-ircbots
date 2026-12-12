@@ -145,8 +145,12 @@ not to, and not to allow any third party to:
   a disauthorized party and/or person.
 
 - use the Application to store or transmit
-  infringing, defamatory, or otherwise slanderous,
-  slurrious, or blasphemous, material.
+  infringing, false allegations, or otherwise 
+  slanderous, slurrious, or blasphemous, 
+  material.
+
+- use the application to commit 
+  fraudulence and theft.
 
 You are responsible for all use of the Application 
 under your license, account, or Devices.
