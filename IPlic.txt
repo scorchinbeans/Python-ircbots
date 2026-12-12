@@ -112,7 +112,10 @@ not to, and not to allow any third party to:
 
 - modify, adapt, translate, or create derivative 
   works based on the Application without citing
-  the application, its authors, and its holders.
+  the application, its authors, and its holders
+  and stating publicly within its contents that 
+  it is a derivative work of this application, 
+  and not an original work.
 
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
