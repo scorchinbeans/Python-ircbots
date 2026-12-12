@@ -150,7 +150,7 @@ not to, and not to allow any third party to:
   material.
 
 - use the application to commit 
-  fraudulence and theft.
+  fraudulence and/or theft.
 
 - Use the application to store or transmit
   any photography or videography depicting
