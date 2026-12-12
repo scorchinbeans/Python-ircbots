@@ -115,7 +115,9 @@ not to, and not to allow any third party to:
   the application, its authors, and its holders
   and stating publicly within its contents that 
   it is a derivative work of this application, 
-  and not an original work.
+  and not an original work. And any such code
+  found as such must, or is assumed by the 
+  court to be, under this software's licenses.
 
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
