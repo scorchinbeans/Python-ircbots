@@ -160,6 +160,11 @@ not to, and not to allow any third party to:
 You are responsible for all use of the Application 
 under your license, account, or Devices.
 
+Sections of source code may be marked themselves
+as derivative works of this application, so that
+their entire project must not be considered one
+instead if discovered to be.
+
 5. Intellectual Property
 
 The Application and all copies of it, including 
