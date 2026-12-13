@@ -4,9 +4,10 @@ Effective Date: aug 4 2025
 Last updated: dec 11 2026
 
 Scorchinbeans co, a legal entity 
-which is ultimately defined and applied
-here, is owned and controlled by the 
-author of this application.
+which is ultimately described into
+being within this license is owned 
+and controlled by the author of 
+this application.
 
 1. Acceptance of This Agreement
 
