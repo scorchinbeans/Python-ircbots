@@ -585,7 +585,7 @@ upon this filesystem directory,
 alledging, accusing, incenuating 
 of, or bearing active and present 
 witness to its decyphered functioning 
-without authorization by its owner(s) 
+without authorization by its licensors'
 including even the unencrypted portions 
 of this data storage medium you are in
 violation of KRS 434.845, KRS 434.855, 
