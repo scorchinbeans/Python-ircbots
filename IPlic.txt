@@ -151,14 +151,17 @@ not to, and not to allow any third party to:
   similar service to third parties if you are
   a disauthorized party and/or person.
 
-- use the Application or any derivative
+- use the Application or any derivative,
+  modified, adapted, and/or translated 
   works to store or transmit infringing, 
   falsely defamatory, or otherwise slanderous, 
   slurrious, or blasphemous, material.
 
-- use the application or any derivative
-  works to commit fraudulence and/or 
-  theft.
+- directly and canonically use the 
+  application, but not any of its 
+  derivative, modified, adapted,
+  and/or translated works to commit 
+  fraudulence and/or theft.
 
 - Use the application or any derivative
   works to store or transmit any photography 
