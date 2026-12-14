@@ -128,7 +128,8 @@ not to, and not to allow any third party to:
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
   its source code, underlying ideas, or algorithms
-  as disauthorized by its IP holder(s), except to the 
+  as disauthorized by its IP holder(s) within this
+  license and/or the source code, except to the 
   extent this restriction is prohibited by applicable 
   law (for example, where the law gives you a 
   non-excludable right to decompile in order to achieve 
