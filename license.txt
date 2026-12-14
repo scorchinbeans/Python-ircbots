@@ -576,9 +576,9 @@ incur felony charges. The following
 paragraph is only certified as
 functioning there.
 
-By authenticating to any cypher or 
-accessing any encyphered and/or 
-authorized data and/or content
+By failing to authenticate to any
+cypher or accessing any encyphered 
+and/or authorized data and/or content
 upon this filesystem directory, 
 alledging, accusing, incenuating 
 of, or bearing active and present 
