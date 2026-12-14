@@ -587,7 +587,8 @@ authorization by its owner(s) including
 even the unencrypted portions of this
 data storage medium you are in
 violation of KRS 434.845, KRS
-434.855, and the 5th amendment.
+434.855, and the 5th amendment,
+as well as IPlic.txt 4-
 
 The Computer system, any of its owner-authorized users'
 other digital property in question, and/which this data,
@@ -600,9 +601,9 @@ psychological, ethical, moral, existential, political,
 ideological, social, philisophical, investigative, legal, 
 or consequential identity, posession, credibility, warrantability, 
 alledgibility, association, complicity, culpability, implicity, 
-responsibility, accountability, usage culpability/liability 
-in/to/of/and interoperability/connectability/modularity, 
-contempt (eg. of court), identity, and/or accountability 
+responsibility, accountability, device/software usage/storage 
+culpability/liability in/to/of/and interoperability/connectability/
+modularity, contempt (eg. of court), identity, and/or accountability 
 directly and/or indirectly by/to/of/for and/or conflated 
 as/with malfeasance, (a) minor(s), obscenity, interest 
 prurience, pedophilia, procedural/substantive unconscionability,
