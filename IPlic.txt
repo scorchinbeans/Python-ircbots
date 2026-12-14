@@ -140,7 +140,7 @@ not to, and not to allow any third party to:
   non-excludable right to decompile in order 
   to achieve interoperability, and only after 
   you have requested the necessary information 
-  from us), or as authorized by its IP holder(s).
+  from us)
 
 - remove, alter, or obscure any copyright, 
   trademark, or other proprietary notice in 
