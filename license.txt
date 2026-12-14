@@ -576,19 +576,19 @@ incur felony charges. The following
 paragraph is only certified as
 functioning there.
 
-By authenticating to any
-cypher or accessing any encyphered
-and/or authorized data and/or content
-upon this hard Drive, alledging,
-accusing, incenuating of, or bearing
-active and present witness to its
-decyphered functioning without
-authorization by its owner(s) including
-even the unencrypted portions of this
-data storage medium you are in
-violation of KRS 434.845, KRS
-434.855, and the 5th amendment,
-as well as IPlic.txt 4-5
+By authenticating to any cypher or 
+accessing any encyphered and/or 
+authorized data and/or content
+upon this filesystem directory, 
+alledging, accusing, incenuating 
+of, or bearing active and present 
+witness to its decyphered functioning 
+without authorization by its owner(s) 
+including even the unencrypted portions 
+of this data storage medium you are in
+violation of KRS 434.845, KRS 434.855, 
+and the 5th amendment, as well as 
+IPlic.txt 4-5
 
 The Computer system, any of its owner-authorized users'
 other digital property in question, and/which this data,
