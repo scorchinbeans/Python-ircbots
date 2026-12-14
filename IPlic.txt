@@ -132,10 +132,10 @@ not to, and not to allow any third party to:
   license and/or the source code, except to the 
   extent this restriction is prohibited by applicable 
   law (for example, where the law gives you a 
-  non-excludable right to decompile in order to achieve 
-  interoperability, and only after you have 
-  requested the necessary information from 
-  us), or as authorized by its IP holder(s).
+  non-excludable right to decompile in order 
+  to achieve interoperability, and only after 
+  you have requested the necessary information 
+  from us), or as authorized by its IP holder(s).
 
 - remove, alter, or obscure any copyright, 
   trademark, or other proprietary notice in 
