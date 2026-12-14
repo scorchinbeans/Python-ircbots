@@ -3,6 +3,11 @@ END-USER LICENSE AGREEMENT
 Effective Date: aug 4 2025
 Last updated: dec 11 2026
 
+This license applies retroactively
+to any software and license complex
+over this application since its
+enoch.
+
 Scorchinbeans co is a legal entity 
 which is ultimately described into
 being within this license is owned 
