@@ -193,8 +193,13 @@ to the licensors.
 Any of the licensee's creative, license/authority
 /freedom by/to/via/over the code belongs to the
 scorchinbeans co. and its owners and subsidiaries.
-Its holder must obey the will of scorchinbeans co.
-as long as he/she is bound by this license.
+Its licensee must obey the will of scorchinbeans 
+co. as long as he/she is bound by this license.
+
+Any franchised code's licensee must ascribe to
+the political candidates decided by scorchinbeans
+co. while it's licensed to them, or be found
+in violation of this license complex.
 
 5. Intellectual Property
 
