@@ -128,7 +128,9 @@ not to, and not to allow any third party to:
   it is a derivative work of this application, 
   and not an original work. And any such code
   found as such must, or is assumed by the 
-  court to be, under this software's licenses.
+  court to be, a scorchinbeans co franchise
+  and is licensed that derivative code for
+  it to exist and by this software license.
 
 - reverse engineer, decompile, or disassemble the 
   Application, or otherwise attempt to discover 
