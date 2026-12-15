@@ -171,9 +171,11 @@ not to, and not to allow any third party to:
   fraudulence and/or theft.
 
 - Use the application or any derivative
-  works to store or transmit any photography 
-  or videography depicting criminal evidence 
-  of sex crimes.
+  works to store or transmit any photography,
+  videography, or other media depicting 
+  criminal evidence of sex crimes, or 
+  you consent for that evidence to be 
+  submitted in court automatically.
 
 You are responsible for all use of the Application 
 under your license, account, or Devices.
