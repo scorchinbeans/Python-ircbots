@@ -123,26 +123,28 @@ not to, and not to allow any third party to:
   the Application;
 
 - modify, adapt, translate, or create derivative 
-  works based on the Application without citing
-  the application, its authors, and its holders
-  and stating publicly within its contents that 
-  it is a derivative work of this application, 
-  and not an original work. And any such code
-  found as such must, or is assumed by the 
-  court to be, a scorchinbeans co franchise
-  and is licensed that derivative code for
-  it to exist and by this software license.
+  works based on the canonical Application as 
+  disauthorized within the canonical application 
+  code without citing the application, its authors, 
+  and its holder and stating publicly within its 
+  contents that it is a derivative work of this 
+  application, and not an original work. And any 
+  such code found as such must, or is assumed by 
+  the court to be, a scorchinbeans co franchise 
+  and is licensed that derivative code for it 
+  to exist and by this software license.
 
 - reverse engineer, decompile, or disassemble the 
-  Application, or otherwise attempt to discover 
-  its source code, underlying ideas, or algorithms
-  as disauthorized by its IP holder(s) within this
-  license and/or the source code, except to the 
-  extent this restriction is prohibited by applicable 
-  law (for example, where the law gives you a 
-  non-excludable right to decompile in order 
-  to achieve interoperability, and only after 
-  you have requested the necessary information 
+  canonical Application, or otherwise attempt to 
+  discover its source code, underlying ideas, or 
+  algorithms as disauthorized by its IP holder(s) 
+  within this license and/or the source code, 
+  except to the extent this restriction is 
+  prohibited by applicable law (for example, 
+  where the law gives you a non-excludable 
+  right to decompile in order to achieve 
+  interoperability, and only after you 
+  have requested the necessary information 
   from us)
 
 - remove, alter, or obscure any copyright, 
