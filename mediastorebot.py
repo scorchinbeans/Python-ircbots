@@ -6,6 +6,11 @@
 # Make it forward profits
 # to the file sellers.
 
+# scorchinbeans co. disauthorizes
+# any direct uninspired "clones"
+# of this bot according to 
+# IPlic.txt 4.*
+
 import argparse
 import os
 import struct
