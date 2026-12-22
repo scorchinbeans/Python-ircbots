@@ -120,7 +120,12 @@ not to, and not to allow any third party to:
 
 - reproduce, distribute, publish, transmit, 
   sell, resell, rent, lease, lend, or sublicense 
-  the Application;
+  the Application unless you are a franchise of
+  scorchinbeans co. In which case, 30% of the
+  profits in such sale to to scorchinbeans co.
+  and any sublicenses or subleases must be
+  submitted to scorchinbeans co. before they
+  may be authorized for usage or vetoed.
 
 - modify, adapt, translate, or create derivative 
   works based on the canonical Application as 
