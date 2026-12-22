@@ -1,6 +1,10 @@
 #! /usr/bin/env python
 # (C) Paulus Madison Hay
 
+# scorchinbeans disauthorizes
+# any access in accordance to
+# IPlic.txt 4.*
+
 import irc.bot
 import irc.strings
 from bot_boilerplate import boilerplate
