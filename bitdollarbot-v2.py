@@ -47,7 +47,8 @@
 # already agreed to the following
 # terms and conditions.
 
-# Such money may not be spent
+# Such money may not be spent and 
+# must immediately be destroyed
 # after the bitcoins backing it
 # have been withdrawn. Such a
 # violation represents fraud,
