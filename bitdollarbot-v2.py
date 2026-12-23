@@ -57,10 +57,11 @@
 # this software.
 
 # If you suspect or expect someone
-# to be spending such spent dollars,
-# report such violations to the
-# author for potential recompense
-# and further investigation.
+# to be spending or holding such 
+# spent dollars, report such 
+# violations to the author for 
+# potential recompense and 
+# further investigation.
 
 # Requirements:
 amazingqr -- https://github.com/x-hw/amazing-qr
