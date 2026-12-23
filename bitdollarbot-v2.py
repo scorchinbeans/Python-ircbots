@@ -51,7 +51,15 @@
 # after the bitcoins backing it
 # have been withdrawn. Such a
 # violation represents fraud,
-# and forgery.
+# and forgery, and you will
+# owe $500 to the author of
+# this software.
+
+# If you suspect or expect someone
+# to be spending such spent dollars,
+# report such violations to the
+# author for potential recompense
+# and further investigation.
 
 # Requirements:
 amazingqr -- https://github.com/x-hw/amazing-qr
