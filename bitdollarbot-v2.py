@@ -40,6 +40,19 @@
 # being the only way to save us from
 # the stagnation.
 
+# This license applies to any
+# money produced by this software.
+# By valuing, holding, and/or
+# spending this money, you have
+# already agreed to the following
+# terms and conditions.
+
+# Such money may not be spent
+# after the bitcoins backing it
+# have been withdrawn. Such a
+# violation represents fraud,
+# and forgery.
+
 # Requirements:
 amazingqr -- https://github.com/x-hw/amazing-qr
 rsa -- https://github.com/sybrenstuvel/python-rsa
