@@ -14,31 +14,6 @@ me to buy copies of the closed source
 application. Thank you for your
 understanding.
 
-None of the business activities or
-practices enacted within the source
-code of this software product are
-intended to be canonically fraudulent.
-That is, in the original protected
-version of this source code.
-
-If any of this source code in its
-original form downloaded from this
-web service directly is perceived
-to exhibit directly fraudulent
-activities inherent to its design
-please call me and I'll either 
-confirm my intentions or I'll 
-correct the source code.
-
-In that even though you could use 
-or modify this software from its 
-canonical form to commit some
-fraudulent activities, by
-design, it's not committing
-any fraudulent activities
-without its user's willful
-and active complicity to.
-
 Some good projects to use
 by other people! To solve
 some of your new problems
