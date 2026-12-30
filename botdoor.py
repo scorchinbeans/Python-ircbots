@@ -200,7 +200,7 @@ while 1:
         nbot.die() # Kill bot thread.
         bot_threads[nbot_name][1].join()
         del(bot_threads[nbot_name])
-        coninue
+        continue
 
     else: nbot.do_command(' '.join(cmd))
 
