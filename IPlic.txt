@@ -227,7 +227,13 @@ software and may and must recieve direct
 support in certain assigned tasks to make
 sure that you're conforming to scorchinbeans
 co. company standards. And during licensed
-updates and/or support/maintainance/
+updates and/or support/maintainance.
+
+If you had used this software while bound by
+this license to achieve some political position
+as a scorchinbeans co. affiliate then you 
+remain bound by this contract until you
+have exited that political position.
 
 5. Intellectual Property
 
@@ -277,7 +283,8 @@ it and continues until terminated.
 Termination by you. You may terminate this 
 Agreement at any time by ceasing all use of 
 the Application and deleting all copies in 
-your possession or control.
+your possession or control unless otherwise
+stated by this license.
 
 Termination by us. This Agreement and your license 
 terminate automatically if you breach any of its 
